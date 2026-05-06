@@ -1,0 +1,19 @@
+name = "cfw-tg-bot"
+main = "src/index.ts"
+compatibility_date = "2026-05-06"
+compatibility_flags = ["nodejs_compat"]
+
+# Production optimization
+minify = true
+
+# Routes: Configure via Cloudflare Dashboard
+# Example: Deploy to "your-domain.com/*" via Dashboard or:
+#   wrangler deploy --route "your-domain.com/*"
+
+[vars]
+ALLOWED_IPS = "0.0.0.0/32" # Изменить перед деплоем (подсеть .../32 только этот IP)
+ALLOWED_DOMAINS = "example.com" # Изменить перед деплоем
+TELEGRAM_API_BASE = "https://api.telegram.org"
+LOG_LEVEL = "INFO"
+MAX_BODY_SIZE = "10485760"
+PROXY_TIMEOUT_MS = "10000"

@@ -1,0 +1,33 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Source code - force LF line endings
+*.ts text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.cjs text eol=lf
+
+# Config files - force LF
+*.json text eol=lf
+*.toml text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Documentation - force LF
+*.md text eol=lf
+
+# Lock files - union merge strategy (avoids conflicts)
+package-lock.json merge=union
+skills-lock.json merge=union
+
+# Generated files - no diff needed
+worker-configuration.d.ts -diff
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
